@@ -1,0 +1,111 @@
+BUILD Warrior
+Total comandos: 771
+Arma principal: 1
+Arma secundária: 1
+Armaduras: 4
+Espíritos/pets 1000 cada: 38
+Tomes/livros da classe: 93
+Stacks 50000: 682
+Itens de outra classe removidos/evitados: OK
+  - 200201041 Chaos Expunging Blade MT2 G6 CWarrior
+  - 301201041 Sky Palace Battlearmor Top MT3 G6 CWarrior
+  - 302201041 Sky Palace Battlearmor Bottoms MT3 G6 CWarrior
+  - 303201041 Sky Palace Battlearmor Gloves MT3 G6 CWarrior
+  - 304201041 Sky Palace Battlearmor Boots MT3 G6 CWarrior
+  - 201201028 Chaos Expunging Knife MT20 G6 CWarrior
+
+BUILD Sorcerer
+Total comandos: 771
+Arma principal: 1
+Arma secundária: 1
+Armaduras: 4
+Espíritos/pets 1000 cada: 38
+Tomes/livros da classe: 93
+Stacks 50000: 682
+Itens de outra classe removidos/evitados: OK
+  - 200202041 Heavenly Dragon Magic Staff MT2 G6 CSorcerer
+  - 301202041 Clear Sky Secret Outfit Top MT3 G6 CSorcerer
+  - 302202041 Clear Sky Secret Outfit Bottoms MT3 G6 CSorcerer
+  - 303202041 Clear Sky Secret Outfit Gloves MT3 G6 CSorcerer
+  - 304202041 Clear Sky Secret Outfit Boots MT3 G6 CSorcerer
+  - 201202028 Heavenly Dragon Magic Fan MT20 G6 CSorcerer
+
+BUILD Taoist
+Total comandos: 771
+Arma principal: 1
+Arma secundária: 1
+Armaduras: 4
+Espíritos/pets 1000 cada: 38
+Tomes/livros da classe: 93
+Stacks 50000: 682
+Itens de outra classe removidos/evitados: OK
+  - 200203041 White Tracing Light Ultimate Sword MT2 G6 CTaoist
+  - 301203041 Circulating Source Outfit Top MT3 G6 CTaoist
+  - 302203041 Circulating Source Outfit Bottoms MT3 G6 CTaoist
+  - 303203041 Circulating Source Outfit Gloves MT3 G6 CTaoist
+  - 304203041 Circulating Source Outfit Boots MT3 G6 CTaoist
+  - 201203028 Purifying Lotus Ultimate Fly-Whisk MT20 G6 CTaoist
+
+BUILD Arbalist
+Total comandos: 771
+Arma principal: 1
+Arma secundária: 1
+Armaduras: 4
+Espíritos/pets 1000 cada: 38
+Tomes/livros da classe: 93
+Stacks 50000: 682
+Itens de outra classe removidos/evitados: OK
+  - 200204041 Skytear Ultimate Bow MT2 G6 CArbalist
+  - 301204041 Changing Path Outfit Top MT3 G6 CArbalist
+  - 302204041 Changing Path Outfit Bottoms MT3 G6 CArbalist
+  - 303204041 Changing Path Outfit Gloves MT3 G6 CArbalist
+  - 304204041 Changing Path Outfit Boots MT3 G6 CArbalist
+  - 201204028 Skytear Ultimate Quiver MT20 G6 CArbalist
+
+BUILD Lancer
+Total comandos: 771
+Arma principal: 1
+Arma secundária: 1
+Armaduras: 4
+Espíritos/pets 1000 cada: 38
+Tomes/livros da classe: 93
+Stacks 50000: 682
+Itens de outra classe removidos/evitados: OK
+  - 200205041 Piercing Night Ultimate Spear MT2 G6 CLancer
+  - 301205041 Zenith Pursuing Uniform Top MT3 G6 CLancer
+  - 302205041 Zenith Pursuing Uniform Bottoms MT3 G6 CLancer
+  - 303205041 Zenith Pursuing Uniform Gloves MT3 G6 CLancer
+  - 304205041 Zenith Pursuing Uniform Boots MT3 G6 CLancer
+  - 201205028 Skyslashing Short Polearm MT20 G6 CLancer
+
+BUILD Darkist
+Total comandos: 771
+Arma principal: 1
+Arma secundária: 1
+Armaduras: 4
+Espíritos/pets 1000 cada: 38
+Tomes/livros da classe: 93
+Stacks 50000: 682
+Itens de outra classe removidos/evitados: OK
+  - 200206030 Dark Mist Soul Manipulating Torch MT2 G6 CDarkist
+  - 301206030 Voidborn Outfit Top MT3 G6 CDarkist
+  - 302206030 Voidborn Outfit Bottoms MT3 G6 CDarkist
+  - 303206030 Voidborn Outfit Gloves MT3 G6 CDarkist
+  - 304206030 Voidborn Outfit Boots MT3 G6 CDarkist
+  - 201206028 Ultimate Book of World Creation MT20 G6 CDarkist
+
+BUILD Lionheart
+Total comandos: 771
+Arma principal: 1
+Arma secundária: 1
+Armaduras: 4
+Espíritos/pets 1000 cada: 38
+Tomes/livros da classe: 93
+Stacks 50000: 682
+Itens de outra classe removidos/evitados: OK
+  - 200207030 Worldshatterer Fist MT2 G6 CLionheart
+  - 301207030 World-Changing Storm Armor Top MT3 G6 CLionheart
+  - 302207030 World-Changing Storm Armor Bottoms MT3 G6 CLionheart
+  - 303207030 World-Changing Storm Armor Gloves MT3 G6 CLionheart
+  - 304207030 World-Changing Storm Armor Boots MT3 G6 CLionheart
+  - 201207028 Winged Fist of Primordial Chaos MT20 G6 CLionheart

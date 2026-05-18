@@ -1,0 +1,116 @@
+﻿Log file open, 05/16/26 20:14:23
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogPakFile: Display: Found Pak file ../../../MirMobile/Content/Paks/MirMobile-WindowsNoEditor.pak attempting to mount.
+LogPakFile: Display: GetPakOrderFromPakFilePath(../../../MirMobile/Content/Paks/MirMobile-WindowsNoEditor.pak): 5
+LogPakFile: Display: Mounting pak file ../../../MirMobile/Content/Paks/MirMobile-WindowsNoEditor.pak.
+LogPakFile: PakFile PrimaryIndexSize=44000
+LogPakFile: PakFile PathHashIndexSize=71968
+LogPakFile: PakFile FullDirectoryIndexSize=106608
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../MirMobile/Content/Paks/MirMobile-WindowsNoEditor.pak' (chunk index -1, root '../../../') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../ File:../../../MirMobile/Content/Paks/MirMobile-WindowsNoEditor.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000024
+LogPlatformFile: Not using cached read wrapper
+LogTaskGraph: Started task graph with 4 named threads and 82 total threads with 3 sets of task threads.
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: -3:00, Platform Override: ''
+LogInit: Display: Loading text-based GConfig....
+LogPluginManager: Mounting plugin InstanceTool
+LogPluginManager: Mounting plugin UIParticle
+LogPluginManager: Mounting plugin WebBrowserWidget
+LogPluginManager: Mounting plugin SoundUtilities
+LogPluginManager: Mounting plugin SignificanceManager
+LogPluginManager: Mounting plugin Synthesis
+LogPluginManager: Mounting plugin AudioSynesthesia
+LogPluginManager: Mounting plugin ExtendedGoogle
+LogPluginManager: Mounting plugin OnlineSubsystem
+LogPluginManager: Mounting plugin OnlineSubsystemUtils
+LogPluginManager: Mounting plugin OnlineSubsystemGoogle
+LogPluginManager: Mounting plugin EasyFirebasePro
+LogPluginManager: Mounting plugin OneStoreIap
+LogPluginManager: Mounting plugin ExtendedApple
+LogPluginManager: Mounting plugin ExtendedFacebook
+LogPluginManager: Mounting plugin ExtendedSteam
+LogPluginManager: Mounting plugin Protobuf
+LogPluginManager: Mounting plugin AndroidGoodies
+LogPluginManager: Mounting plugin IOSGoodies
+LogPluginManager: Mounting plugin WNGamePlugin
+LogPluginManager: Mounting plugin JWTRuntime
+LogPluginManager: Mounting plugin Xsolla
+LogPluginManager: Mounting plugin PolygonButton
+LogPluginManager: Mounting plugin GMESDK
+LogPluginManager: Mounting plugin WemixCoreKit
+LogPluginManager: Mounting plugin WemixPay
+LogPluginManager: Mounting plugin WemixSDK
+LogPluginManager: Mounting plugin Paper2D
+LogPluginManager: Mounting plugin AISupport
+LogPluginManager: Mounting plugin EnvironmentQueryEditor
+LogPluginManager: Mounting plugin LightPropagationVolume
+LogPluginManager: Mounting plugin CameraShakePreviewer
+LogPluginManager: Mounting plugin GameplayCameras
+LogPluginManager: Mounting plugin TemplateSequence
+LogPluginManager: Mounting plugin LevelSequenceEditor
+LogPluginManager: Mounting plugin OodleData
+LogPluginManager: Mounting plugin OodleNetwork
+LogPluginManager: Mounting plugin AnimationSharing
+LogPluginManager: Mounting plugin PluginUtils
+LogPluginManager: Mounting plugin PropertyAccessEditor
+LogPluginManager: Mounting plugin AssetManagerEditor
+LogPluginManager: Mounting plugin FacialAnimation
+LogPluginManager: Mounting plugin GeometryMode
+LogPluginManager: Mounting plugin VariantManagerContent
+LogPluginManager: Mounting plugin AutomationUtils
+LogPluginManager: Mounting plugin ScreenshotTools
+LogPluginManager: Mounting plugin BackChannel
+LogPluginManager: Mounting plugin ChaosClothEditor
+LogPluginManager: Mounting plugin ChaosCloth
+LogPluginManager: Mounting plugin ChaosEditor
+LogPluginManager: Mounting plugin PlanarCut
+LogPluginManager: Mounting plugin GeometryProcessing
+LogPluginManager: Mounting plugin EditableMesh
+LogPluginManager: Mounting plugin GeometryCollectionPlugin
+LogPluginManager: Mounting plugin ProceduralMeshComponent
+LogPluginManager: Mounting plugin ChaosSolverPlugin
+LogPluginManager: Mounting plugin ChaosNiagara
+LogPluginManager: Mounting plugin Niagara
+LogPluginManager: Mounting plugin PythonScriptPlugin
+LogPluginManager: Mounting plugin GeometryCache
+LogPluginManager: Mounting plugin MotoSynth
+LogPluginManager: Mounting plugin OpenImageDenoise
+LogPluginManager: Mounting plugin PlatformCrypto
+LogPluginManager: Mounting plugin MagicLeapPassableWorld
+LogPluginManager: Mounting plugin AvfMedia
+LogPluginManager: Mounting plugin ImgMedia
+LogPluginManager: Mounting plugin MediaCompositing
+LogPluginManager: Mounting plugin WmfMedia
+LogPluginManager: Mounting plugin MeshPainting
+LogPluginManager: Mounting plugin TcpMessaging
+LogPluginManager: Mounting plugin ActorSequence
+LogPluginManager: Mounting plugin MatineeToLevelSequence
+LogPluginManager: Mounting plugin OnlineSubsystemNull
+LogPluginManager: Mounting plugin LauncherChunkInstaller
+LogPluginManager: Mounting plugin ActorLayerUtilities
+LogPluginManager: Mounting plugin AndroidPermission
+LogPluginManager: Mounting plugin AppleImageUtils
+LogPluginManager: Mounting plugin AssetTags
+LogPluginManager: Mounting plugin AudioCapture
+LogPluginManager: Mounting plugin ChunkDownloader
+LogPluginManager: Mounting plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting plugin MobilePatchingUtils
+LogPluginManager: Mounting plugin OpenXREyeTracker
+LogPluginManager: Mounting plugin OpenXR
+LogPluginManager: Mounting plugin OpenXRHandTracking
+LogPluginManager: Mounting plugin LiveLink
+LogPluginManager: Mounting plugin Takes
+LogPluginManager: Mounting plugin RuntimePhysXCooking
+LogPluginManager: Mounting plugin SoundFields
+LogPluginManager: Mounting plugin WebMMoviePlayer
+LogPluginManager: Mounting plugin WebMMedia
+LogPluginManager: Mounting plugin WindowsMoviePlayer
+[2026.05.16-20.14.23:607][  0]LogMemory: Platform Memory Stats for WindowsNoEditor
+[2026.05.16-20.14.23:607][  0]LogMemory: Process Physical Memory: 82.49 MB used, 82.50 MB peak
+[2026.05.16-20.14.23:607][  0]LogMemory: Process Virtual Memory: 85.18 MB used, 85.18 MB peak
+[2026.05.16-20.14.23:607][  0]LogMemory: Physical Memory: 8735.10 MB used,  23938.95 MB free, 32674.04 MB total
+[2026.05.16-20.14.23:607][  0]LogMemory: Virtual Memory: 134190360.00 MB used,  27364.08 MB free, 134217728.00 MB total
+[2026.05.16-20.14.34:889][  0]Global                                    Fatal         
+[2026.05.16-20.14.35:179][  1]gc.TimeBetweenPurgingPendingKillObjects = "600.0"
+[2026.05.16-20.15.00:838][830]Log file closed, 05/16/26 20:15:00

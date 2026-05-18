@@ -1,0 +1,431 @@
+[
+	{
+		"Memo": "2026:05:15 02:04",
+		"Date": "Auto Save"
+	},
+	{
+		"CustomizingType": 1,
+		"Name": "프리셋",
+		"Value": 1
+	},
+	{
+		"CustomizingType": 2,
+		"Name": "머리모양",
+		"Value": 260000
+	},
+	{
+		"CustomizingType": 3,
+		"Name": "머리색",
+		"Value": 261004
+	},
+	{
+		"CustomizingType": 4,
+		"Name": "얼굴",
+		"Value": 265001
+	},
+	{
+		"CustomizingType": 5,
+		"Name": "피부색",
+		"Value": 262052
+	},
+	{
+		"CustomizingType": 6,
+		"Name": " 눈동자색상",
+		"Value": 263020
+	},
+	{
+		"CustomizingType": 7,
+		"Name": "입술색상",
+		"Value": 266001
+	},
+	{
+		"CustomizingType": 8,
+		"Name": "눈화장",
+		"Value": 264016
+	},
+	{
+		"CustomizingType": 9,
+		"Name": "볼터치",
+		"Value": 265016
+	},
+	{
+		"CustomizingType": 10,
+		"Name": "피부광택",
+		"Value": 14
+	},
+	{
+		"CustomizingType": 11,
+		"Name": "입술광택",
+		"Value": 34
+	},
+	{
+		"CustomizingType": 12,
+		"Name": "점위치_x",
+		"Value": 27
+	},
+	{
+		"CustomizingType": 13,
+		"Name": "점위치_y",
+		"Value": 57
+	},
+	{
+		"CustomizingType": 14,
+		"Name": "점농도",
+		"Value": 100
+	},
+	{
+		"CustomizingType": 15,
+		"Name": "눈동자회전(위아래)",
+		"Value": -22
+	},
+	{
+		"CustomizingType": 16,
+		"Name": "눈위치(높이)",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 17,
+		"Name": "눈위치(간격)",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 18,
+		"Name": "눈전체크기",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 19,
+		"Name": "눈회전",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 20,
+		"Name": "눈크기(위아래)",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 21,
+		"Name": "눈동자크기",
+		"Value": -2
+	},
+	{
+		"CustomizingType": 22,
+		"Name": "눈썹(높이)",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 23,
+		"Name": "눈섭위치(간격)",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 24,
+		"Name": "눈썹(기울기)",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 25,
+		"Name": "눈썹(모양)",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 26,
+		"Name": "눈썹(두께)",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 27,
+		"Name": "L_눈윗라인01_x",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 28,
+		"Name": "L_눈윗라인01_y",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 29,
+		"Name": "L_눈윗라인02_x",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 30,
+		"Name": "L_눈윗라인02_y",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 31,
+		"Name": "L_눈아랫라인_x",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 32,
+		"Name": "L_눈아랫라인_y",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 33,
+		"Name": "L_앞트임_x",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 34,
+		"Name": "L_앞트임_y",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 35,
+		"Name": "L_뒷트임_x",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 36,
+		"Name": "L_뒷트임_y",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 37,
+		"Name": "애교살",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 38,
+		"Name": "코위치(위아래)",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 39,
+		"Name": "코끝높이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 40,
+		"Name": "코끝위치",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 41,
+		"Name": "코등위치",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 42,
+		"Name": "코너비",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 43,
+		"Name": "콧방울너비",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 44,
+		"Name": "콧등너비",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 45,
+		"Name": "입위치(위아래)",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 46,
+		"Name": "눈썹 깊이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 47,
+		"Name": "입크기(좌우)",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 48,
+		"Name": "윗입술넓이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 49,
+		"Name": "윗입술벌림",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 50,
+		"Name": "아랫입술넓이",
+		"Value": 2
+	},
+	{
+		"CustomizingType": 51,
+		"Name": "아랫입술벌림",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 52,
+		"Name": "입꼬리위치(위아래)",
+		"Value": 3
+	},
+	{
+		"CustomizingType": 53,
+		"Name": "입돌출",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 54,
+		"Name": "윗 입술 모음",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 55,
+		"Name": "아랫 입술 모음",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 56,
+		"Name": "눈썹길이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 57,
+		"Name": "콧방울높이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 58,
+		"Name": "인중양옆높이",
+		"Value": -15
+	},
+	{
+		"CustomizingType": 59,
+		"Name": "광대위치_X",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 60,
+		"Name": "광대위치_Y",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 61,
+		"Name": "광대높이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 62,
+		"Name": "볼높이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 63,
+		"Name": "하관넓이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 64,
+		"Name": "하관높이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 65,
+		"Name": "하관 돌출",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 66,
+		"Name": "턱넓이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 67,
+		"Name": "턱길이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 68,
+		"Name": "턱높이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 69,
+		"Name": "턱각도",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 70,
+		"Name": "콧대위높이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 71,
+		"Name": "콧볼각도",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 72,
+		"Name": "이마높이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 73,
+		"Name": "피부색농도",
+		"Value": 100
+	},
+	{
+		"CustomizingType": 74,
+		"Name": "눈동자색밝기",
+		"Value": 100
+	},
+	{
+		"CustomizingType": 75,
+		"Name": "헤어광택(스펙큘러)",
+		"Value": 50
+	},
+	{
+		"CustomizingType": 76,
+		"Name": "코높이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 77,
+		"Name": "코뿌리너비",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 78,
+		"Name": "머리색농도",
+		"Value": 100
+	},
+	{
+		"CustomizingType": 79,
+		"Name": "눈화장농도",
+		"Value": 100
+	},
+	{
+		"CustomizingType": 80,
+		"Name": "입술색농도",
+		"Value": 8
+	},
+	{
+		"CustomizingType": 81,
+		"Name": "눈동자회전(좌우)",
+		"Value": 16
+	},
+	{
+		"CustomizingType": 82,
+		"Name": "바깥턱높이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 83,
+		"Name": "바깥턱높이",
+		"Value": 0
+	},
+	{
+		"CustomizingType": 84,
+		"Name": "볼터치농도",
+		"Value": -100
+	},
+	{
+		"CustomizingType": 85,
+		"Name": "얼굴 윤곽",
+		"Value": 0
+	}
+]

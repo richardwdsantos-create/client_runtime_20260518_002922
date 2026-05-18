@@ -1,0 +1,16 @@
+﻿1:C 18 May 2026 03:25:50.834 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:C 18 May 2026 03:25:50.834 * Redis version=7.4.9, bits=64, commit=00000000, modified=0, pid=1, just started
+1:C 18 May 2026 03:25:50.834 * Configuration loaded
+1:M 18 May 2026 03:25:50.835 * monotonic clock: POSIX clock_gettime
+1:M 18 May 2026 03:25:50.836 * Running mode=standalone, port=6379.
+1:M 18 May 2026 03:25:50.837 * Server initialized
+1:M 18 May 2026 03:25:50.842 * Reading RDB base file on AOF loading...
+1:M 18 May 2026 03:25:50.842 * Loading RDB produced by version 7.4.9
+1:M 18 May 2026 03:25:50.842 * RDB age 24141 seconds
+1:M 18 May 2026 03:25:50.842 * RDB memory usage when created 0.90 Mb
+1:M 18 May 2026 03:25:50.842 * RDB is base AOF
+1:M 18 May 2026 03:25:50.842 * Done loading RDB, keys loaded: 0, keys expired: 0.
+1:M 18 May 2026 03:25:50.842 * DB loaded from base file appendonly.aof.1.base.rdb: 0.003 seconds
+1:M 18 May 2026 03:25:50.842 * DB loaded from append only file: 0.004 seconds
+1:M 18 May 2026 03:25:50.842 * Opening AOF incr file appendonly.aof.1.incr.aof on server start
+1:M 18 May 2026 03:25:50.842 * Ready to accept connections tcp

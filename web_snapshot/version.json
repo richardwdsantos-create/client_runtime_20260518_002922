@@ -1,0 +1,14 @@
+{
+    "ok":  true,
+    "service":  "black-legends-patch",
+    "game":  "Black Legends",
+    "version":  "1.3.0",
+    "major":  1,
+    "minor":  3,
+    "patch":  0,
+    "patchRootUrl":  "http://127.0.0.1:8080/patch/",
+    "patchSubPath":  "global/1.3.0/",
+    "serverInfoUrl":  "http://127.0.0.1:8080/serverinfo/AOS/serverinfoglobal.json",
+    "wemadeServiceUrl":  "http://127.0.0.1:7000/global/version/check",
+    "updatedAt":  "2026-05-18 00:17:03"
+}

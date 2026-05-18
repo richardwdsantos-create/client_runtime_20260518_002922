@@ -1,0 +1,149 @@
+VALIDAÇÃO DAS BUILDS V8
+Regra: cada build só usa itens da própria classe ou Universal.
+
+======================================================================
+Warrior
+======================================================================
+Arma: Item 200201041 1 | Chaos Expunging Blade | Classe: Warrior | Grade 6 Tier 1
+Armadura Top: Item 301201041 1 | Sky Palace Battlearmor Top | Classe: Warrior | Grade 6 Tier 1
+Armadura Bottom: Item 302201041 1 | Sky Palace Battlearmor Bottoms | Classe: Warrior | Grade 6 Tier 1
+Luva: Item 303201041 1 | Sky Palace Battlearmor Gloves | Classe: Warrior | Grade 6 Tier 1
+Bota: Item 304201041 1 | Sky Palace Battlearmor Boots | Classe: Warrior | Grade 6 Tier 1
+Colar: Item 401201041 1 | Heavenly Zenith Necklace | Classe: Universal | Grade 6 Tier 1
+Bracelete: Item 402201041 1 | Heavenly Zenith Bracelet | Classe: Universal | Grade 6 Tier 1
+Anel: Item 403201041 1 | Heavenly Zenith Ring | Classe: Universal | Grade 6 Tier 1
+Brinco: Item 404201028 1 | Heavenly Zenith Earrings | Classe: Universal | Grade 6 Tier 1
+Medalhão: Item 405201028 1 | Celestial Dragon Seal Medallion | Classe: Universal | Grade 6 Tier 1
+Charm: Item 406201028 1 | Celestial Scale Saint Charm | Classe: Universal | Grade 6 Tier 1
+Spirit/Pet 1: Item 110321002 1 | Grand General of the Empire | Classe: Warrior | Grade 4 Tier 1
+Spirit/Pet 2: Item 110321003 1 | Guardian of Holy Light | Classe: Warrior | Grade 4 Tier 1
+Spirit/Pet 3: Item 110321001 1 | Hero of Everlasting Blaze | Classe: Warrior | Grade 5 Tier 1
+Spirit/Pet 4: Item 110820015 1 | Heritage Roadster | Classe: Universal | Grade 5 Tier 1
+Spirit/Pet 5: Item 110820014 1 | Scarlet Roadster | Classe: Universal | Grade 5 Tier 1
+Conferência: OK - nenhum item exclusivo de outra classe
+
+======================================================================
+Sorcerer
+======================================================================
+Arma: Item 200202041 1 | Heavenly Dragon Magic Staff | Classe: Sorcerer | Grade 6 Tier 1
+Armadura Top: Item 301202041 1 | Clear Sky Secret Outfit Top | Classe: Sorcerer | Grade 6 Tier 1
+Armadura Bottom: Item 302202041 1 | Clear Sky Secret Outfit Bottoms | Classe: Sorcerer | Grade 6 Tier 1
+Luva: Item 303202041 1 | Clear Sky Secret Outfit Gloves | Classe: Sorcerer | Grade 6 Tier 1
+Bota: Item 304202041 1 | Clear Sky Secret Outfit Boots | Classe: Sorcerer | Grade 6 Tier 1
+Colar: Item 401201041 1 | Heavenly Zenith Necklace | Classe: Universal | Grade 6 Tier 1
+Bracelete: Item 402201041 1 | Heavenly Zenith Bracelet | Classe: Universal | Grade 6 Tier 1
+Anel: Item 403201041 1 | Heavenly Zenith Ring | Classe: Universal | Grade 6 Tier 1
+Brinco: Item 404201028 1 | Heavenly Zenith Earrings | Classe: Universal | Grade 6 Tier 1
+Medalhão: Item 405201028 1 | Celestial Dragon Seal Medallion | Classe: Universal | Grade 6 Tier 1
+Charm: Item 406201028 1 | Celestial Scale Saint Charm | Classe: Universal | Grade 6 Tier 1
+Spirit/Pet 1: Item 110720004 1 | Dark Star Goldking | Classe: Universal | Grade 5 Tier 1
+Spirit/Pet 2: Item 110820003 1 | Sage of the Forest | Classe: Universal | Grade 4 Tier 1
+Spirit/Pet 3: Item 110322001 1 | Frost Queen of Eternal Winter | Classe: Sorcerer | Grade 5 Tier 1
+Spirit/Pet 4: Item 110322003 1 | Ancient God's Avatar | Classe: Sorcerer | Grade 4 Tier 1
+Spirit/Pet 5: Item 110322002 1 | Honorable Dark Knight | Classe: Sorcerer | Grade 4 Tier 1
+Conferência: OK - nenhum item exclusivo de outra classe
+
+======================================================================
+Taoist
+======================================================================
+Arma: Item 200203041 1 | White Tracing Light Ultimate Sword | Classe: Taoist | Grade 6 Tier 1
+Armadura Top: Item 301203041 1 | Circulating Source Outfit Top | Classe: Taoist | Grade 6 Tier 1
+Armadura Bottom: Item 302203041 1 | Circulating Source Outfit Bottoms | Classe: Taoist | Grade 6 Tier 1
+Luva: Item 303203041 1 | Circulating Source Outfit Gloves | Classe: Taoist | Grade 6 Tier 1
+Bota: Item 304203041 1 | Circulating Source Outfit Boots | Classe: Taoist | Grade 6 Tier 1
+Colar: Item 401201041 1 | Heavenly Zenith Necklace | Classe: Universal | Grade 6 Tier 1
+Bracelete: Item 402201041 1 | Heavenly Zenith Bracelet | Classe: Universal | Grade 6 Tier 1
+Anel: Item 403201041 1 | Heavenly Zenith Ring | Classe: Universal | Grade 6 Tier 1
+Brinco: Item 404201028 1 | Heavenly Zenith Earrings | Classe: Universal | Grade 6 Tier 1
+Medalhão: Item 405201028 1 | Celestial Dragon Seal Medallion | Classe: Universal | Grade 6 Tier 1
+Charm: Item 406201028 1 | Celestial Scale Saint Charm | Classe: Universal | Grade 6 Tier 1
+Spirit/Pet 1: Item 110720008 1 | Devil of Lightning Raijios | Classe: Universal | Grade 4 Tier 1
+Spirit/Pet 2: Item 110820003 1 | Sage of the Forest | Classe: Universal | Grade 4 Tier 1
+Spirit/Pet 3: Item 110323001 1 | Sublime Goddess of Heaven | Classe: Taoist | Grade 5 Tier 1
+Spirit/Pet 4: Item 110323003 1 | Shadow of Black Night | Classe: Taoist | Grade 4 Tier 1
+Spirit/Pet 5: Item 110323002 1 | Ancient Royal Honor Guard | Classe: Taoist | Grade 4 Tier 1
+Conferência: OK - nenhum item exclusivo de outra classe
+
+======================================================================
+Arbalist
+======================================================================
+Arma: Item 200204041 1 | Skytear Ultimate Bow | Classe: Arbalist | Grade 6 Tier 1
+Armadura Top: Item 301204041 1 | Changing Path Outfit Top | Classe: Arbalist | Grade 6 Tier 1
+Armadura Bottom: Item 302204041 1 | Changing Path Outfit Bottoms | Classe: Arbalist | Grade 6 Tier 1
+Luva: Item 303204041 1 | Changing Path Outfit Gloves | Classe: Arbalist | Grade 6 Tier 1
+Bota: Item 304204041 1 | Changing Path Outfit Boots | Classe: Arbalist | Grade 6 Tier 1
+Colar: Item 401201041 1 | Heavenly Zenith Necklace | Classe: Universal | Grade 6 Tier 1
+Bracelete: Item 402201041 1 | Heavenly Zenith Bracelet | Classe: Universal | Grade 6 Tier 1
+Anel: Item 403201041 1 | Heavenly Zenith Ring | Classe: Universal | Grade 6 Tier 1
+Brinco: Item 404201028 1 | Heavenly Zenith Earrings | Classe: Universal | Grade 6 Tier 1
+Medalhão: Item 405201028 1 | Celestial Dragon Seal Medallion | Classe: Universal | Grade 6 Tier 1
+Charm: Item 406201028 1 | Celestial Scale Saint Charm | Classe: Universal | Grade 6 Tier 1
+Spirit/Pet 1: Item 110720007 1 | Thunder Divine Dragon Toril | Classe: Universal | Grade 4 Tier 1
+Spirit/Pet 2: Item 110324001 1 | Guardian of the Serene Forest | Classe: Arbalist | Grade 5 Tier 1
+Spirit/Pet 3: Item 110324003 1 | Battle Knight of Judgment | Classe: Arbalist | Grade 4 Tier 1
+Spirit/Pet 4: Item 110324002 1 | Noble Rose | Classe: Arbalist | Grade 4 Tier 1
+Spirit/Pet 5: Item 110820015 1 | Heritage Roadster | Classe: Universal | Grade 5 Tier 1
+Conferência: OK - nenhum item exclusivo de outra classe
+
+======================================================================
+Lancer
+======================================================================
+Arma: Item 200205041 1 | Piercing Night Ultimate Spear | Classe: Lancer | Grade 6 Tier 1
+Armadura Top: Item 301205041 1 | Zenith Pursuing Uniform Top | Classe: Lancer | Grade 6 Tier 1
+Armadura Bottom: Item 302205041 1 | Zenith Pursuing Uniform Bottoms | Classe: Lancer | Grade 6 Tier 1
+Luva: Item 303205041 1 | Zenith Pursuing Uniform Gloves | Classe: Lancer | Grade 6 Tier 1
+Bota: Item 304205041 1 | Zenith Pursuing Uniform Boots | Classe: Lancer | Grade 6 Tier 1
+Colar: Item 401201041 1 | Heavenly Zenith Necklace | Classe: Universal | Grade 6 Tier 1
+Bracelete: Item 402201041 1 | Heavenly Zenith Bracelet | Classe: Universal | Grade 6 Tier 1
+Anel: Item 403201041 1 | Heavenly Zenith Ring | Classe: Universal | Grade 6 Tier 1
+Brinco: Item 404201028 1 | Heavenly Zenith Earrings | Classe: Universal | Grade 6 Tier 1
+Medalhão: Item 405201028 1 | Celestial Dragon Seal Medallion | Classe: Universal | Grade 6 Tier 1
+Charm: Item 406201028 1 | Celestial Scale Saint Charm | Classe: Universal | Grade 6 Tier 1
+Spirit/Pet 1: Item 110720007 1 | Thunder Divine Dragon Toril | Classe: Universal | Grade 4 Tier 1
+Spirit/Pet 2: Item 110325001 1 | Thunder God of Cataclysm | Classe: Lancer | Grade 5 Tier 1
+Spirit/Pet 3: Item 110325003 1 | Leonine Ruler of Eternal Gold | Classe: Lancer | Grade 4 Tier 1
+Spirit/Pet 4: Item 110325002 1 | Shadow Warrior | Classe: Lancer | Grade 4 Tier 1
+Spirit/Pet 5: Item 110820015 1 | Heritage Roadster | Classe: Universal | Grade 5 Tier 1
+Conferência: OK - nenhum item exclusivo de outra classe
+
+======================================================================
+Darkist
+======================================================================
+Arma: Item 200206030 1 | Dark Mist Soul Manipulating Torch | Classe: Darkist | Grade 6 Tier 1
+Armadura Top: Item 301206030 1 | Voidborn Outfit Top | Classe: Darkist | Grade 6 Tier 1
+Armadura Bottom: Item 302206030 1 | Voidborn Outfit Bottoms | Classe: Darkist | Grade 6 Tier 1
+Luva: Item 303206030 1 | Voidborn Outfit Gloves | Classe: Darkist | Grade 6 Tier 1
+Bota: Item 304206030 1 | Voidborn Outfit Boots | Classe: Darkist | Grade 6 Tier 1
+Colar: Item 401201041 1 | Heavenly Zenith Necklace | Classe: Universal | Grade 6 Tier 1
+Bracelete: Item 402201041 1 | Heavenly Zenith Bracelet | Classe: Universal | Grade 6 Tier 1
+Anel: Item 403201041 1 | Heavenly Zenith Ring | Classe: Universal | Grade 6 Tier 1
+Brinco: Item 404201028 1 | Heavenly Zenith Earrings | Classe: Universal | Grade 6 Tier 1
+Medalhão: Item 405201028 1 | Celestial Dragon Seal Medallion | Classe: Universal | Grade 6 Tier 1
+Charm: Item 406201028 1 | Celestial Scale Saint Charm | Classe: Universal | Grade 6 Tier 1
+Spirit/Pet 1: Item 110720004 1 | Dark Star Goldking | Classe: Universal | Grade 5 Tier 1
+Spirit/Pet 2: Item 110720006 1 | Deathbringer Khalion | Classe: Universal | Grade 4 Tier 1
+Spirit/Pet 3: Item 110820015 1 | Heritage Roadster | Classe: Universal | Grade 5 Tier 1
+Spirit/Pet 4: Item 110820014 1 | Scarlet Roadster | Classe: Universal | Grade 5 Tier 1
+Spirit/Pet 5: Item 110820013 1 | Platinum Quad | Classe: Universal | Grade 5 Tier 1
+Conferência: OK - nenhum item exclusivo de outra classe
+
+======================================================================
+Lionheart
+======================================================================
+Arma: Item 200207030 1 | Worldshatterer Fist | Classe: Lionheart | Grade 6 Tier 1
+Armadura Top: Item 301207030 1 | World-Changing Storm Armor Top | Classe: Lionheart | Grade 6 Tier 1
+Armadura Bottom: Item 302207030 1 | World-Changing Storm Armor Bottoms | Classe: Lionheart | Grade 6 Tier 1
+Luva: Item 303207030 1 | World-Changing Storm Armor Gloves | Classe: Lionheart | Grade 6 Tier 1
+Bota: Item 304207030 1 | World-Changing Storm Armor Boots | Classe: Lionheart | Grade 6 Tier 1
+Colar: Item 401201041 1 | Heavenly Zenith Necklace | Classe: Universal | Grade 6 Tier 1
+Bracelete: Item 402201041 1 | Heavenly Zenith Bracelet | Classe: Universal | Grade 6 Tier 1
+Anel: Item 403201041 1 | Heavenly Zenith Ring | Classe: Universal | Grade 6 Tier 1
+Brinco: Item 404201028 1 | Heavenly Zenith Earrings | Classe: Universal | Grade 6 Tier 1
+Medalhão: Item 405201028 1 | Celestial Dragon Seal Medallion | Classe: Universal | Grade 6 Tier 1
+Charm: Item 406201028 1 | Celestial Scale Saint Charm | Classe: Universal | Grade 6 Tier 1
+Spirit/Pet 1: Item 110820009 1 | Divine Creature White Tiger | Classe: Universal | Grade 4 Tier 1
+Spirit/Pet 2: Item 110720006 1 | Deathbringer Khalion | Classe: Universal | Grade 4 Tier 1
+Spirit/Pet 3: Item 110820003 1 | Sage of the Forest | Classe: Universal | Grade 4 Tier 1
+Spirit/Pet 4: Item 110820015 1 | Heritage Roadster | Classe: Universal | Grade 5 Tier 1
+Spirit/Pet 5: Item 110820014 1 | Scarlet Roadster | Classe: Universal | Grade 5 Tier 1
+Conferência: OK - nenhum item exclusivo de outra classe

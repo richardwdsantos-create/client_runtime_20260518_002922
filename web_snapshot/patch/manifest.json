@@ -1,0 +1,19 @@
+{
+    "ok":  true,
+    "project":  "Black Legends",
+    "phase":  "CLIENT2_REAL_FLIST",
+    "version":  "1.3.0",
+    "note":  "Real flist.dat/mlist.dat extracted from client MirMobile Content additional fmlist.",
+    "files":  [
+                  {
+                      "file":  "flist.dat",
+                      "size":  9379840,
+                      "sha256":  "b50748c917ff31eaf6edfd94f4b57f96e981e1963db38e6dd76aa721a4969013"
+                  },
+                  {
+                      "file":  "mlist.dat",
+                      "size":  1511424,
+                      "sha256":  "93e646820d0be8d53684c7c2552b63566cf43542a9a33f34d3138522d09e39a4"
+                  }
+              ]
+}

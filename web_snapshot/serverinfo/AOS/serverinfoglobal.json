@@ -1,0 +1,24 @@
+{
+  "ServerInfo": [
+    {
+      "WorldID": 3,
+      "WorldName": "Black Legends",
+      "IP": "127.0.0.1",
+      "Port": 31000,
+      "State": 1,
+      "Recommend": 1
+    }
+  ],
+  "NoticeURL": "http://127.0.0.1:8080/notice/notice.html",
+  "PatchURL": "http://127.0.0.1:8080/patch/",
+  "Inspection": false,
+  "BaseSetting": {
+    "1.3.0": {
+      "PatchRootUrl": "http://127.0.0.1:8080/patch/",
+      "PatchSubPath": "global/1.3.0/",
+      "WemadeServiceLogin": "True",
+      "WemadeServiceUrl": "http://127.0.0.1:7000/global/version/check",
+      "WemadeServiceVersion": "1.3.0"
+    }
+  }
+}
